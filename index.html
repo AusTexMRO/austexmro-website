@@ -72,6 +72,8 @@ nav a.login:hover,nav a.login:focus-visible{background:#f7f3ea;color:#6e5c32}
 .list li{padding:22px 0;border-top:1px solid var(--line)}
 .list strong{display:block;font-size:16px;margin-bottom:4px}
 .list span{color:var(--mute);font-size:15px}
+.list a.more{display:flex;width:fit-content;align-items:center;min-height:44px;margin-top:6px;font-size:15px;font-weight:600;color:#6e5c32;text-decoration:none;border-bottom:1px solid transparent}
+.list a.more:hover,.list a.more:focus-visible{border-bottom-color:#6e5c32;outline:none}
 .contact{background:var(--char);color:#f4f0e8}
 .contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px;margin-top:36px}
 .contact .k{font-size:13px;color:var(--gold-l);margin-bottom:6px}
@@ -186,10 +188,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
       <p style="margin-top:16px;color:var(--mute)">Email or call and we'll take it from there.</p>
     </div>
     <ul class="list">
-      <li><strong>Report a repair</strong><span>Email us your building name and unit number, what needs fixing and a photo if you can.</span></li>
-      <li><strong>Gate access &amp; FOBs</strong><span>New residents complete the gate access form before access is set up.</span></li>
-      <li><strong>Pets</strong><span>Ask us for a pet application before a new pet moves in.</span></li>
-      <li><strong>Renting or selling</strong><span>Talk to us about leasing or selling your home.</span></li>
+      <li><strong>Report a repair</strong><span>Email us your building name and unit number, what needs fixing and a photo if you can.</span><a class="more" href="mailto:admin@austex.biz?subject=Repair%20request&amp;body=Building%20name%3A%0AUnit%20number%3A%0AWhat%20needs%20fixing%3A%0ABest%20time%20to%20access%3A%0A%28Please%20attach%20a%20photo%20if%20you%20can.%29%0A">Report a repair ›</a></li>
+      <li><strong>Security access</strong><span>New residents complete a security access form before access is set up.</span><a class="more" href="mailto:admin@austex.biz?subject=Security%20access%20request&amp;body=Building%20name%3A%0AUnit%20number%3A%0AName%28s%29%20of%20resident%28s%29%3A%0A">Request access ›</a></li>
+      <li><strong>Pets</strong><span>Ask us for a pet application before a new pet moves in.</span><a class="more" href="mailto:admin@austex.biz?subject=Pet%20application%20request&amp;body=Building%20name%3A%0AUnit%20number%3A%0AType%20and%20breed%20of%20pet%3A%0A">Request a pet application ›</a></li>
+      <li><strong>Renting or selling</strong><span>Talk to us about leasing or selling your home.</span><a class="more" href="mailto:admin@austex.biz?subject=Renting%20or%20selling%20enquiry&amp;body=Building%20name%3A%0AUnit%20number%3A%0AI%27d%20like%20to%20talk%20about%3A%20renting%20/%20selling%0A">Enquire ›</a></li>
     </ul>
   </div>
 </section>
