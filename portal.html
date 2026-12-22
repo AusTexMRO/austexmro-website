@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal login – AusTex MRO</title>
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta name="description" content="AusTex MRO Pty Ltd – management rights, property management and sales on the Gold Coast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--gold:#9a834c;--gold-l:#c2a970;--char:#1b1a17;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#1b1a17,#efebe3);--mute:light-dark(#5d5850,#b8b0a2);--soft:light-dark(#f6f3ee,#1b1a17);--line:light-dark(#e6e0d5,#2e2b26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:.2px}
+h1{font-size:clamp(38px,5.4vw,58px)}
+h2{font-size:clamp(32px,4vw,46px)}
+h3{font-size:25px}
+p{margin:0 0 14px;max-width:64ch}
+.band{padding-block:clamp(56px,7vw,104px);padding-left:max(6vw,16px);padding-right:max(6vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.rule{width:56px;height:2px;background:var(--gold);margin:18px 0 22px}
+.kicker{font-size:14px;font-weight:600;color:var(--gold)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(6vw,16px);flex-wrap:wrap}
+header img{height:50px;width:auto}
+nav{display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:12px 14px;color:var(--ink)}
+nav a:hover,nav a:focus-visible{color:var(--gold);outline:none}
+nav a.cta{background:var(--gold);color:#fff;border-radius:3px;margin-left:8px}
+nav a.cta:hover,nav a.cta:focus-visible{background:#86713f;color:#fff}
+nav a.login{border:1px solid var(--gold);color:#6e5c32;border-radius:3px;margin-left:8px;display:inline-flex;align-items:center;gap:6px}
+nav a.login:hover,nav a.login:focus-visible{background:#f7f3ea;color:#6e5c32}
+.hero{background:var(--char);color:#f4f0e8}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{color:#cfc8ba;font-size:17px}
+.hero .kicker{color:var(--gold-l)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:3px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.solid{background:var(--gold);color:#fff}
+.btn.solid:hover{background:#86713f}
+.btn.line{border:1px solid #8b8576;color:#f4f0e8}
+.btn.line:hover{border-color:var(--gold-l);color:var(--gold-l)}
+.btn:focus-visible{outline:2px solid var(--gold-l);outline-offset:3px}
+.elev{width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.facts{background:var(--gold);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 40px}
+.facts div{font-size:15px}
+.facts strong{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;line-height:1.2}
+.split{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px)}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
+.svc{display:grid;gap:0}
+.svc div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.svc div:last-child{border-bottom:1px solid var(--line)}
+.svc p{color:var(--mute);margin:0}
+@media(max-width:600px){.svc div{grid-template-columns:minmax(0,1fr)}}
+.prop{background:var(--soft)}
+.prop .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:820px){.prop .wrap{grid-template-columns:minmax(0,1fr)}}
+.prop .frame{background:var(--bg);border:1px solid var(--line);padding:clamp(16px,3vw,32px)}
+.stat{display:flex;gap:40px;flex-wrap:wrap;margin-top:8px}
+.stat b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:48px;font-weight:600;line-height:1;color:var(--gold)}
+.stat span{font-size:14px;color:var(--mute)}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 40px}
+.list li{padding:22px 0;border-top:1px solid var(--line)}
+.list strong{display:block;font-size:16px;margin-bottom:4px}
+.list span{color:var(--mute);font-size:15px}
+.contact{background:var(--char);color:#f4f0e8}
+.contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px;margin-top:36px}
+.contact .k{font-size:13px;color:var(--gold-l);margin-bottom:6px}
+.contact .v{font-size:19px;font-weight:500;overflow-wrap:anywhere}
+.contact .v small{display:block;font-size:15px;font-weight:400;color:#cfc8ba}
+.contact a{text-decoration:none;border-bottom:1px solid var(--gold)}
+.contact p{color:#cfc8ba}
+footer{background:#121110;color:#9e978a;font-size:13px;padding:22px max(6vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="index.html#top" aria-label="AusTex MRO home"><img src="logo.png" alt="AusTex MRO – Management Rights Operator" width="100" height="50"></a>
+    <nav aria-label="Main">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#allisee">Allisee Villas</a>
+      <a href="index.html#residents">Residents &amp; owners</a>
+      <a class="cta" href="index.html#contact">Contact</a>
+      <a class="login" href="portal.html"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Portal login</a>
+    </nav>
+  </div>
+</header>
+<main style="min-height:60vh;display:flex;align-items:center;justify-content:center;padding:64px max(6vw,16px);background:#f7f3ea">
+  <div style="max-width:520px;text-align:center">
+    <div style="font-size:12px;letter-spacing:.2em;font-weight:600;color:#6e5c32;text-transform:uppercase">Committee &amp; resident portal</div>
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(34px,5vw,48px);line-height:1.1;margin:14px 0 16px">Coming soon</h1>
+    <p style="margin:0 0 28px;color:#5d574c">Our online portal for committee members, owners and residents is on its way. In the meantime, please contact us directly.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn solid" href="mailto:admin@austex.biz">Email admin@austex.biz</a>
+      <a class="btn" style="border:1px solid #8b8576;color:#2a2620" href="tel:1300287839">Call 1300 287 839</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© AusTex MRO Pty Ltd · ABN 55 697 404 381</span>
+    <span>Licence No. 4957332 (AusTex MRO Pty Ltd) · Licence No. 3982126 (Deanne Avery)</span>
+  </div>
+</footer>
+</body>
+</html>
