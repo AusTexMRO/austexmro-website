@@ -60,6 +60,9 @@ nav a.login:hover,nav a.login:focus-visible{background:#f7f3ea;color:#6e5c32}
 .svc div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 32px;padding:26px 0;border-top:1px solid var(--line)}
 .svc div:last-child{border-bottom:1px solid var(--line)}
 .svc p{color:var(--mute);margin:0}
+.ticks{list-style:none;margin:14px 0 0;padding:0;color:var(--mute)}
+.ticks li{position:relative;padding:4px 0 4px 22px}
+.ticks li::before{content:"";position:absolute;left:2px;top:12px;width:10px;height:5px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
 @media(max-width:600px){.svc div{grid-template-columns:minmax(0,1fr)}}
 .prop{background:var(--soft)}
 .prop .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -151,7 +154,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
       <h2>What we do</h2>
     </div>
     <div class="svc">
-      <div><h3>Management rights</h3><p>Caretaking of common property for the body corporate – grounds, buildings, security access, contractors and scheduled servicing – with regular reports to the committee.</p></div>
+      <div><h3>Management rights</h3><div style="display:block;padding:0;border:0"><p>Caretaking of common property for the body corporate – grounds, buildings, security access, contractors and scheduled servicing. Every job, quote and invoice is tracked in our own management system, so the committee always knows where things stand:</p><ul class="ticks"><li>A regular caretaker report with photos and the status of every job</li><li>Registers for maintenance, building equipment, pets and security access</li><li>Contractor licences and insurance checked and kept on file</li><li>Quotes obtained and presented for approval before work goes ahead</li><li>Planned maintenance and budget forecasts prepared ahead of the general meeting</li></ul></div></div>
       <div><h3>Property management</h3><p>Leasing and managing residential properties across the Gold Coast – tenant selection, leases, routine inspections, maintenance and the rental trust account.</p></div>
       <div><h3>Sales</h3><p>Selling homes and apartments across the Gold Coast – including in the communities we manage, where we already know the building and its residents.</p></div>
     </div>
